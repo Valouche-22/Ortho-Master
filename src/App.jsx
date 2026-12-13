@@ -60,6 +60,8 @@ import {
 // ============================================================================
 // OrthoMaître — données : phonèmes et phonologie / système orthographique
 // ============================================================================
+// OrthoMaître — données : phonèmes et phonologie / système orthographique
+// ============================================================================
 
 const NATURES_SHEETS = [
   {
@@ -1211,8 +1213,8 @@ const EXAM_BANK_L2 = [
   },
   {
     "natureId": "voyelles",
-    "sentence": "Six voyelles écrites.",
-    "target": "Six",
+    "sentence": "Six voyelles écrites, mais combien de sons de voyelles ?",
+    "target": "",
     "prompt": "Combien de phonèmes vocaliques ?",
     "options": [
       "6",
