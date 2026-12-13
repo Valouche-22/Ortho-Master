@@ -58,6 +58,8 @@ import {
 // ============================================================================
 // OrthoMaître — données : phonèmes et phonologie / système orthographique
 // ============================================================================
+// OrthoMaître — données : phonèmes et phonologie / système orthographique
+// ============================================================================
 
 const NATURES_SHEETS = [
   {
@@ -342,8 +344,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 1",
-        "title": "Phonème, son, lettre et API",
-        "body": "• PHONÈME : plus petite unité sonore qui permet de différencier deux mots. « Sac » et « lac » ne diffèrent que par un phonème, /s/ contre /l/.\n• SON : produit par la voix. Avec les élèves, on dit « son » pour parler des phonèmes sans le terme technique.\n• LETTRE : unité de l’alphabet, 26 lettres dont 6 voyelles et 20 consonnes. Les accents, le tréma et la cédille aident aussi à transcrire les phonèmes.\n• PHONOLOGIE : elle étudie les sons dans le système d’une langue, leurs oppositions ; elle permet de différencier les mots.\n• API : l’alphabet phonétique international transcrit n’importe quel son avec un signe unique, quelle que soit sa graphie. Il y a 36 phonèmes en français. Exemple : « chapeau » = 7 lettres, mais /ʃapo/ = 4 phonèmes.",
+        "title": "Phonème, son et lettre : ce qui s’entend, ce qui s’écrit",
+        "body": "L’essentiel : une lettre s’écrit, un phonème s’entend.\n\n• PHONÈME : plus petite unité sonore qui différencie deux mots.\n→ « sac » / « lac » : un seul phonème change, le mot change.\n• SON : ce que produit la voix.\n→ Avec les élèves, on dit « son » plutôt que « phonème ».\n• LETTRE : unité de l’alphabet.\n→ 26 lettres : 6 voyelles et 20 consonnes.\n→ Accents, tréma et cédille aident aussi à noter les phonèmes.\n• PHONOLOGIE : étude des sons dans le système d’une langue.\n→ Elle s’intéresse à leurs oppositions, qui différencient les mots.\n• API (alphabet phonétique international) : un signe unique pour chaque son, quelle que soit son écriture.\n→ 36 phonèmes en français.\n→ « chapeau » : 7 lettres, mais seulement 4 phonèmes.\n→ Tu dois comprendre le principe, pas savoir écrire en API.\n\nÀ retenir : lettres = ce qui s’écrit ; phonèmes = ce qui s’entend.",
         "tip": "Lettres = ce qui s’écrit. Phonèmes = ce qui s’entend."
       },
       {
@@ -443,13 +445,13 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "phoneme",
         "title": "Exercice sur ardoise — Phonème ou lettre ?",
-        "prompt": "Écris de mémoire : la définition du phonème, le nombre de lettres et de phonèmes de « chapeau », et ce que permet l’API.",
+        "prompt": "Écris de mémoire, en 3 points : 1) la définition du phonème, avec l’exemple sac / lac ; 2) le nombre de lettres et le nombre de phonèmes de « chapeau » (les nombres seulement) ; 3) ce que permet l’API et le nombre de phonèmes en français.",
         "checklist": [
           "Phonème : plus petite unité qui différencie deux mots (sac / lac)",
-          "Chapeau : 7 lettres, 4 phonèmes /ʃapo/",
-          "API : un signe unique par son, 36 phonèmes en français"
+          "« chapeau » : 7 lettres, 4 phonèmes",
+          "API : un signe unique par son ; 36 phonèmes en français"
         ],
-        "tip": "Page blanche : écris d’abord, vérifie ensuite."
+        "tip": "Définitions et nombres seulement : aucune transcription en API à écrire."
       }
     ]
   },
@@ -461,8 +463,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 2",
-        "title": "Les voyelles : orales et nasales",
-        "body": "• VOYELLE : son sonore, les cordes vocales vibrent (c’est le voisement) et l’air circule librement, sans obstacle. Toute syllabe contient au moins une voyelle.\n• Ne confonds pas les 6 voyelles ÉCRITES (a, e, i, o, u, y) et les 16 PHONÈMES vocaliques.\n• 12 voyelles ORALES : l’air s’échappe par la bouche ([a] dans sac).\n• 4 voyelles NASALES : l’air s’échappe aussi par le nez ([ɑ̃] dans enfant, [ɛ̃] dans vin, [ɔ̃] dans bon, [œ̃] dans brun).",
+        "title": "Les voyelles : 12 orales, 4 nasales",
+        "body": "L’essentiel : une voyelle laisse passer l’air librement et fait vibrer les cordes vocales.\n\n• VOYELLE : son sonore, sans obstacle pour l’air.\n→ Le voisement, c’est cette vibration des cordes vocales.\n→ Toute syllabe contient au moins une voyelle.\n• À ne pas confondre :\n→ 6 voyelles ÉCRITES : a, e, i, o, u, y.\n→ 16 PHONÈMES vocaliques, c’est-à-dire 16 sons de voyelles.\n• 12 voyelles ORALES : l’air s’échappe par la bouche.\n→ Exemple : le son « a » de « sac ».\n• 4 voyelles NASALES : l’air s’échappe aussi par le nez.\n→ Exemples : « enfant », « vin », « bon », « brun ».\n\nÀ retenir : 6 voyelles écrites, mais 16 phonèmes vocaliques = 12 oraux + 4 nasaux.",
         "tip": "6 voyelles écrites, 16 phonèmes vocaliques : 12 oraux + 4 nasaux."
       },
       {
@@ -573,13 +575,13 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "voyelles",
         "title": "Exercice sur ardoise — Voyelles",
-        "prompt": "Écris de mémoire : les 6 voyelles écrites, le nombre de phonèmes vocaliques oraux et nasaux, et un exemple de voyelle nasale.",
+        "prompt": "Écris de mémoire, en 3 points : 1) les 6 voyelles écrites ; 2) le nombre de phonèmes vocaliques oraux, nasaux et au total ; 3) un mot contenant une voyelle nasale, en précisant par où passe l’air.",
         "checklist": [
           "6 voyelles écrites : a, e, i, o, u, y",
           "16 phonèmes vocaliques : 12 oraux + 4 nasaux",
-          "Nasale : [ɑ̃] dans enfant (air aussi par le nez)"
+          "Voyelle nasale : « enfant » (l’air passe aussi par le nez)"
         ],
-        "tip": "12 + 4 = 16."
+        "tip": "Écrites d’un côté, phonèmes de l’autre : 12 + 4 = 16."
       }
     ]
   },
@@ -591,8 +593,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 3",
-        "title": "Les consonnes : air entravé",
-        "body": "• CONSONNE : elle ne peut pas former une syllabe à elle seule, et l’air est toujours entravé.\n• OCCLUSIVE : l’air est bloqué derrière un obstacle ([p], [b], [t], [d], [k], [g]).\n• CONSTRICTIVE : l’air est seulement gêné, avec un bruit de frottement ([f], [s], [z], [ʃ]).\n• SOURDE : les cordes vocales ne vibrent pas ([p], [s], [t], [k]). SONORE ou voisée : elles vibrent ([b], [z], [d], [g]).\n• Les erreurs des élèves viennent souvent de la confusion entre sourdes et sonores, ou du lieu d’articulation (lèvres, dents, palais) : « saussure » pour chaussure, « bouzer » pour pousser.",
+        "title": "Les consonnes : l’air est toujours entravé",
+        "body": "L’essentiel : une consonne ne forme pas une syllabe à elle seule, car l’air y est toujours entravé.\n\nPremière distinction : comment l’air est entravé.\n• OCCLUSIVE : l’air est bloqué derrière un obstacle.\n→ Exemples : le « p » de « papa », mais aussi b, t, d, k, g.\n• CONSTRICTIVE : l’air est seulement gêné, avec un bruit de frottement.\n→ Exemples : le « s » de « sac », mais aussi f, z et le « ch » de « chaussure ».\n\nDeuxième distinction : les cordes vocales vibrent-elles ?\n• SOURDE : elles ne vibrent pas (p, s, t, k).\n• SONORE, ou voisée : elles vibrent (b, z, d, g).\n\n• Chez les élèves, les erreurs viennent souvent d’une confusion sourde / sonore, ou du lieu d’articulation (lèvres, dents, palais) : « saussure » pour chaussure, « bouzer » pour pousser.\n\nÀ retenir : air bloqué = occlusive ; air gêné = constrictive ; vibration = sonore.",
         "tip": "Paires à retenir : [p]/[b], [t]/[d], [k]/[g], [s]/[z], [f]/[v]."
       },
       {
@@ -705,13 +707,13 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "consonnes",
         "title": "Exercice sur ardoise — Consonnes",
-        "prompt": "Écris de mémoire les paires sourde/sonore et un exemple d’occlusive et de constrictive.",
+        "prompt": "Écris de mémoire, en 3 points : 1) la différence entre consonne sourde et consonne sonore ; 2) la définition d’une occlusive, avec un mot-exemple ; 3) la définition d’une constrictive, avec un mot-exemple.",
         "checklist": [
-          "Paires : [p]/[b], [t]/[d], [k]/[g], [s]/[z], [f]/[v]",
-          "Occlusive : air bloqué ([p], [b])",
-          "Constrictive : air gêné, frottement ([f], [s])"
+          "Sourde : cordes vocales immobiles ; sonore : elles vibrent",
+          "Occlusive : air bloqué (ex. le « p » de « papa »)",
+          "Constrictive : air seulement gêné, frottement (ex. le « s » de « sac »)"
         ],
-        "tip": "Sourde d’abord, sonore ensuite."
+        "tip": "Main sur la gorge : si ça vibre, c’est sonore. Aucun symbole à écrire."
       }
     ]
   },
@@ -723,8 +725,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 4",
-        "title": "Les trois semi-consonnes",
-        "body": "• SEMI-CONSONNE : son de transition, sonore comme une voyelle mais avec un bruit de frottement comme une consonne. Toujours accompagnée d’une voyelle, principalement devant une voyelle autre que le e caduc.\n• YOD [j] : graphies i (pied), y (yeux), il (œil), ill (oreille, fille). Exemple : paille.\n• OUÉ [w] : s’écrit ou, sauf oi devant [a] et oin devant [ɛ̃]. Exemples : poire, trois, moins, groin.\n• UÉ [ɥ] : s’écrit toujours u, jamais en position finale. Exemples : huile, lui, fuite.\n• Piège : après deux consonnes de la même syllabe, ce n’est plus une semi-consonne mais la voyelle : plier [plije], ébloui [eblui], cruelle [kʁyɛl].",
+        "title": "Les trois semi-consonnes : paille, poire, huile",
+        "body": "L’essentiel : une semi-consonne est entre la voyelle et la consonne, et elle accompagne toujours une voyelle.\n\n• SEMI-CONSONNE : son de transition.\n→ Sonore comme une voyelle, mais avec un frottement comme une consonne.\n→ Principalement devant une voyelle autre que le e caduc.\n• YOD [j], le son de « paille » : il s’écrit i (pied), y (yeux), il (œil) ou ill (oreille, fille).\n• OUÉ [w], le son de « poire » : il s’écrit ou.\n→ Aussi oi devant le son « a » (trois) et oin devant une voyelle nasale (moins, groin).\n• UÉ [ɥ], le son de « huile » : il s’écrit toujours u, jamais en position finale.\n→ Exemples : huile, lui, fuite.\n• PIÈGE : après deux consonnes de la même syllabe, ce n’est plus une semi-consonne, mais la voyelle.\n→ Exemples : plier, ébloui, cruelle.\n\nÀ retenir : paille, poire, huile — et le piège après deux consonnes.",
         "tip": "[j] paille, [w] poire, [ɥ] huile."
       },
       {
@@ -845,14 +847,14 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "semi_consonnes",
         "title": "Exercice sur ardoise — Semi-consonnes",
-        "prompt": "Écris de mémoire les trois semi-consonnes, un exemple de chaque, et le piège après deux consonnes.",
+        "prompt": "Écris de mémoire, en 4 points : 1) le yod : un mot-exemple et ses graphies ; 2) le oué : un mot-exemple et ses graphies ; 3) le ué : un mot-exemple et sa graphie ; 4) le piège après deux consonnes, avec un exemple.",
         "checklist": [
-          "[j] paille (i, y, il, ill)",
-          "[w] poire (ou, oi, oin)",
-          "[ɥ] huile (toujours u)",
-          "Après 2 consonnes : voyelle (plier [plije], cruelle [kʁyɛl])"
+          "Yod : « paille » (graphies i, y, il, ill)",
+          "Oué : « poire » (graphie ou ; aussi oi, oin)",
+          "Ué : « huile » (toujours u)",
+          "Après 2 consonnes : ce n’est plus une semi-consonne, mais la voyelle (plier, cruelle)"
         ],
-        "tip": "Paille, poire, huile."
+        "tip": "Pars des mots — paille, poire, huile — pas des symboles."
       }
     ]
   },
@@ -864,8 +866,8 @@ const STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 5",
-        "title": "Décomposer une syllabe",
-        "body": "• SYLLABE : groupe de sons prononcé en une seule émission de voix, avec obligatoirement une seule voyelle.\n• ATTAQUE : la consonne ou le groupe de consonnes initial. RIME : ce qui suit, composée du NOYAU (la voyelle) et de la CODA (la consonne ou le groupe après la voyelle). Exemple [kʁab] : attaque [kʁ], noyau [a], coda [b].\n• OUVERTE : terminée par une voyelle prononcée ([ʒi], [go] dans gigot). FERMÉE : terminée par une consonne prononcée ([fɔʁ], [tyn] dans infortune).\n• Syllabes GRAPHIQUES (à l’écrit) et PHONIQUES (à l’oral) peuvent différer : « écriture » = 4 graphiques (é-cri-tu-re), 3 phoniques [e-kʁi-tyʁ] ; « père » = 2 graphiques, 1 phonique [pɛʁ].",
+        "title": "La syllabe : attaque, noyau, coda",
+        "body": "L’essentiel : chaque syllabe contient une seule voyelle ; on la repère, puis on regarde ce qui est avant et après.\n\n• SYLLABE : groupe de sons prononcé en une seule émission de voix.\n→ Obligatoirement une seule voyelle.\n• Exemple, « crabe » (une syllabe) :\n→ ATTAQUE : les consonnes avant la voyelle, ici « cr ».\n→ NOYAU : la voyelle, ici « a ».\n→ CODA : les consonnes après la voyelle, ici « b ».\n→ RIME = noyau + coda.\n• OUVERTE : elle finit par une voyelle prononcée.\n→ Exemples : « gi » et « go » dans gigot.\n• FERMÉE : elle finit par une consonne prononcée.\n→ Exemples : « for » et « tune » dans infortune.\n• À l’écrit et à l’oral, le compte peut différer :\n→ Syllabes GRAPHIQUES (à l’écrit) : « écriture » = 4 (é-cri-tu-re).\n→ Syllabes PHONIQUES (à l’oral) : « écriture » = 3.\n→ « père » = 2 graphiques, mais 1 phonique.\n\nÀ retenir : attaque avant la voyelle, noyau = la voyelle, coda après ; ouverte = finit par une voyelle.",
         "tip": "Attaque + noyau + coda. Ouverte = finit par une voyelle."
       },
       {
@@ -986,13 +988,13 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "syllabe",
         "title": "Exercice sur ardoise — Syllabes",
-        "prompt": "Écris de mémoire : attaque, noyau et coda de [kʁab], et les syllabes graphiques et phoniques de « écriture ».",
+        "prompt": "Écris de mémoire, en 3 points : 1) dans « crabe », l’attaque, le noyau et la coda ; 2) pour « écriture », le nombre de syllabes graphiques (avec le découpage) et le nombre de syllabes phoniques ; 3) la différence entre syllabe ouverte et syllabe fermée.",
         "checklist": [
-          "[kʁab] : attaque [kʁ], noyau [a], coda [b]",
-          "Écriture : 4 graphiques (é-cri-tu-re), 3 phoniques [e-kʁi-tyʁ]",
-          "Ouverte : finit par une voyelle ; fermée : par une consonne"
+          "« crabe » : attaque « cr », noyau « a », coda « b » (rime = a + b)",
+          "« écriture » : 4 syllabes graphiques (é-cri-tu-re), 3 phoniques",
+          "Ouverte : finit par une voyelle prononcée ; fermée : par une consonne prononcée"
         ],
-        "tip": "Une voyelle par syllabe."
+        "tip": "Repère d’abord la voyelle : attaque avant, coda après."
       }
     ]
   },
@@ -1005,7 +1007,7 @@ const STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 6",
         "title": "E caduc et graphies d’un phonème",
-        "body": "• E CADUC (instable, sourd ou muet) : voyelle la plus écrite, la moins prononcée, jamais accentuée. Sa prononciation dépend du niveau de langue, de l’accent régional et de la diction.\n• Finale de mot : il chute (robe [ʁɔb]), sauf « le » et « ce ». Milieu de mot : prononcé obligatoirement après plus d’une consonne prononcée (justement) ; superflu après une seule (sam(e)di, un ch(e)val). Début de mot : les deux sont possibles (demander), mais obligatoire après 2 consonnes et dans « que », « dehors ».\n• Un phonème a plusieurs graphies : [k] s’écrit qu (qui), c (cacher), k (koala), ch (chorale), q (cinq). Inversement, une lettre peut valoir plusieurs phonèmes : s = [s] dans sac, [z] dans vase.\n• L’élève transcrit ce qu’il entend : « vorêt » pour forêt révèle une confusion [f]/[v].",
+        "body": "L’essentiel : le e caduc s’écrit souvent mais se prononce peu, et un même son peut s’écrire de plusieurs façons.\n\n• E CADUC (instable, sourd ou muet) : voyelle la plus écrite, la moins prononcée, jamais accentuée.\n→ Sa prononciation dépend du niveau de langue, de l’accent régional et de la diction.\n• En FINALE de mot : il chute (robe), sauf dans « le » et « ce ».\n• Au MILIEU de mot :\n→ Obligatoire après plus d’une consonne prononcée (justement).\n→ Superflu après une seule consonne : sam(e)di, un ch(e)val.\n• Au DÉBUT de mot : les deux sont possibles (demander).\n→ Mais obligatoire après 2 consonnes, et dans « que » et « dehors ».\n• Un même son, plusieurs graphies : le son « k » s’écrit qu (qui), c (cacher), k (koala), ch (chorale), q (cinq).\n• Inversement, une lettre peut valoir plusieurs sons : s vaut le son de « sac », mais celui de « vase » entre deux voyelles.\n• L’élève écrit ce qu’il entend : « vorêt » pour forêt révèle une confusion entre f et v.\n\nÀ retenir : e caduc final = il chute ; un phonème, plusieurs graphies.",
         "tip": "E caduc final : il chute. Un phonème, plusieurs graphies."
       },
       {
@@ -1126,13 +1128,13 @@ const STEPS_DATA = [
         "type": "ardoise",
         "natureId": "e_caduc",
         "title": "Exercice sur ardoise — Bilan phonologie",
-        "prompt": "Écris de mémoire : la règle du e caduc en finale, cinq graphies du son « k » avec un exemple, et la prononciation particulière de « femme ».",
+        "prompt": "Écris de mémoire, en 3 points : 1) la règle du e caduc en finale de mot, avec ses exceptions ; 2) les cinq graphies du son « k », avec un exemple de chacune ; 3) la différence de prononciation du s dans « sac » et dans « vase ».",
         "checklist": [
-          "E caduc final : chute (robe), sauf le et ce",
+          "E caduc final : il chute (robe), sauf dans « le » et « ce »",
           "Son « k » : qu (qui), c (cacher), k (koala), ch (chorale), q (cinq)",
-          "Femme se prononce comme fame"
+          "s : son de « sac » au début ; son de « vase » entre deux voyelles"
         ],
-        "tip": "Un phonème, plusieurs graphies."
+        "tip": "Finale d’abord, puis un son / plusieurs graphies, puis l’inverse."
       }
     ]
   }
@@ -1938,7 +1940,7 @@ const PHRASES_SHEETS = [
     "name": "Les erreurs selon Catach",
     "shortName": "Erreurs",
     "category": "forme",
-    "summary": "Typologie des erreurs d’élèves : extragraphiques, phonogrammiques, morphogrammiques, logogrammiques, idéogrammiques, non fonctionnelles.",
+    "summary": "Typologie des erreurs d’élèves : phonogrammiques, morphogrammiques, logogrammiques.",
     "pitfalls": "Erreur extragraphique = oral erroné (« suchoter »). Erreur graphique = oral juste, écrit erroné (« briler » pour briller).",
     "items": [
       {
@@ -2028,7 +2030,7 @@ const PHRASES_STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 1",
         "title": "Trois références : son, sens, histoire",
-        "body": "• L’écriture française est ALPHABÉTIQUE : les 26 lettres transcrivent à l’origine les phonèmes.\n• 1. Référence au SON : un phonème a plusieurs écritures ([s] = s, ss, t, x), une lettre vaut plusieurs phonèmes (c = [k] ou [s]), et un groupe de 2 ou 3 lettres peut valoir un seul phonème (au, eau).\n• 2. Référence au SENS : des lettres muettes portent les marques grammaticales, distinguent les homophones et indiquent les familles de mots. Aide pour le lecteur, difficulté pour le scripteur.\n• 3. Référence à l’HISTOIRE : lettres étymologiques (corps, du latin corpus) et historiques (année).",
+        "body": "L’essentiel : l’orthographe française ne note pas que les sons ; elle renvoie aussi au sens et à l’histoire des mots.\n\n• L’écriture française est ALPHABÉTIQUE : les 26 lettres transcrivent à l’origine les phonèmes.\n• 1. Référence au SON :\n→ Un phonème a plusieurs écritures : le son « s » s’écrit s, ss, t ou x.\n→ Une lettre vaut plusieurs phonèmes : c vaut le son « k » ou le son « s ».\n→ Un groupe de 2 ou 3 lettres peut valoir un seul phonème : au, eau.\n• 2. Référence au SENS : des lettres muettes portent les marques grammaticales, distinguent les homophones et indiquent les familles de mots.\n→ Aide pour le lecteur, difficulté pour le scripteur.\n• 3. Référence à l’HISTOIRE : lettres étymologiques (corps, du latin corpus) et lettres historiques (année).\n\nÀ retenir : son, sens, histoire — les trois références de l’orthographe.",
         "tip": "Son, sens, histoire : les trois références de l’orthographe."
       },
       {
@@ -2113,11 +2115,11 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "grapheme",
         "title": "Exercice sur ardoise — Trois références",
-        "prompt": "Écris de mémoire les trois références de l’orthographe française, avec un exemple de chacune.",
+        "prompt": "Écris de mémoire, en 3 points, les trois références de l’orthographe française : 1) le son ; 2) le sens ; 3) l’histoire. Pour chacune, une phrase courte et un exemple.",
         "checklist": [
-          "Son : [s] = s, ss, t, x",
-          "Sens : lettres muettes, marques grammaticales et homophones",
-          "Histoire : corps (corpus), année"
+          "Son : un phonème a plusieurs écritures (le son « s » = s, ss, t, x)",
+          "Sens : lettres muettes pour les marques grammaticales, les homophones et les familles de mots",
+          "Histoire : « corps » (du latin corpus), « année »"
         ],
         "tip": "Son, sens, histoire."
       }
@@ -2131,8 +2133,8 @@ const PHRASES_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 2",
-        "title": "Compter les graphèmes",
-        "body": "• GRAPHÈME : unité graphique. Il peut être constitué d’UNE lettre (par = 3 graphèmes, 3 phonèmes), de DEUX lettres, un DIGRAMME (an, on, au, ai, ph, ch), de TROIS lettres, un TRIGRAMME (eau, oin, ain), ou d’une lettre avec un signe diacritique, accent ou cédille (é, è, à, ô, ê, â, ù, ç).\n• Exemples : CARTABLE = 8 lettres / 8 graphèmes. MAMAN = 5 lettres / 4 graphèmes dont 1 digramme (m-a-m-an). PAINS = 5 lettres / 3 graphèmes dont 1 trigramme (p-ain-s).",
+        "title": "Compter les graphèmes, pas les lettres",
+        "body": "L’essentiel : un graphème est une unité graphique ; il peut contenir plusieurs lettres, donc lettres et graphèmes ne se comptent pas pareil.\n\nUn graphème peut être :\n• UNE lettre : « par » = 3 graphèmes, 3 phonèmes.\n• DEUX lettres, un DIGRAMME : an, on, au, ai, ph, ch.\n• TROIS lettres, un TRIGRAMME : eau, oin, ain.\n• Une lettre avec un signe diacritique (accent ou cédille) : é, è, à, ô, ê, â, ù, ç.\n\nExemples à comparer :\n• CARTABLE : 8 lettres, 8 graphèmes.\n• MAMAN : 5 lettres, 4 graphèmes (m-a-m-an), dont 1 digramme, « an ».\n• PAINS : 5 lettres, 3 graphèmes (p-ain-s), dont 1 trigramme, « ain ».\n\nÀ retenir : compte les unités, pas les lettres — maman = 4 graphèmes, pains = 3.",
         "tip": "Lettres ≠ graphèmes : maman 5 lettres, 4 graphèmes."
       },
       {
@@ -2236,13 +2238,13 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "grapheme",
         "title": "Exercice sur ardoise — Graphèmes",
-        "prompt": "Écris de mémoire : la définition du graphème, un digramme, un trigramme, et le découpage de « maman » et « pains ».",
+        "prompt": "Écris de mémoire, en 3 points : 1) la définition du graphème et les quatre formes qu’il peut prendre ; 2) le découpage de « maman » en graphèmes ; 3) le découpage de « pains » en graphèmes.",
         "checklist": [
-          "Graphème : unité graphique (1 lettre, digramme, trigramme, signe diacritique)",
-          "Digramme : an, ch, ph ; trigramme : eau, ain",
-          "Maman : m-a-m-an = 4 ; pains : p-ain-s = 3"
+          "Graphème : unité graphique (1 lettre, digramme, trigramme, ou lettre avec signe diacritique)",
+          "« maman » : m-a-m-an = 4 graphèmes, dont le digramme « an »",
+          "« pains » : p-ain-s = 3 graphèmes, dont le trigramme « ain »"
         ],
-        "tip": "Unités, pas lettres."
+        "tip": "Compte les unités, pas les lettres : « an » et « ain » comptent pour un."
       }
     ]
   },
@@ -2254,8 +2256,8 @@ const PHRASES_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 3",
-        "title": "Deux grandes catégories de graphèmes",
-        "body": "• PHONOGRAMME : graphème qui transcrit un phonème. Ils forment l’essentiel du système : 130 phonogrammes pour 36 phonèmes. Exemple : agneau = a-gn-eau, 3 phonogrammes.\n• MORPHOGRAMME : graphème qui apporte une information autre que phonique. GRAMMATICAL : nombre, genre, personne (le x de agneaux, marque du pluriel). LEXICAL : la famille du mot (le t de enfant, qui relie à enfanter, enfantillage).\n• Nina Catach parle de plurisystème : l’orthographe ne note pas seulement les sons, elle exprime aussi les relations avec la syntaxe, la morphologie et le lexique.",
+        "title": "Phonogramme ou morphogramme ?",
+        "body": "L’essentiel : un graphème transcrit un son, ou bien il apporte une information.\n\n• PHONOGRAMME : graphème qui transcrit un phonème.\n→ Ils forment l’essentiel du système : 130 phonogrammes pour 36 phonèmes.\n→ Exemple : « agneau » = a-gn-eau, 3 phonogrammes.\n• MORPHOGRAMME : graphème qui apporte une information autre que phonique. Deux sortes :\n→ GRAMMATICAL : nombre, genre, personne. Exemple : le x de « agneaux », marque du pluriel.\n→ LEXICAL : la famille du mot. Exemple : le t de « enfant », qui relie à enfanter, enfantillage.\n• Nina Catach parle de plurisystème : l’orthographe ne note pas seulement les sons.\n→ Elle exprime aussi les relations avec la syntaxe, la morphologie et le lexique.\n\nÀ retenir : phonogramme = un son ; morphogramme = une information, grammaticale ou de famille.",
         "tip": "Phonogramme = un son. Morphogramme = une information."
       },
       {
@@ -2368,13 +2370,13 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "morphogramme",
         "title": "Exercice sur ardoise — Phonogramme ou morphogramme ?",
-        "prompt": "Écris de mémoire les définitions des trois catégories et un exemple de morphogramme grammatical et lexical.",
+        "prompt": "Écris de mémoire, en 3 points : 1) la définition du phonogramme, avec le découpage de « agneau » ; 2) la définition du morphogramme grammatical, avec un exemple ; 3) la définition du morphogramme lexical, avec un exemple.",
         "checklist": [
-          "Phonogramme : transcrit un phonème (a-gn-eau)",
-          "Morphogramme grammatical : x de agneaux (pluriel)",
-          "Morphogramme lexical : t de enfant (enfanter)"
+          "Phonogramme : transcrit un phonème (« agneau » = a-gn-eau)",
+          "Morphogramme grammatical : information de nombre, genre ou personne (le x de « agneaux », pluriel)",
+          "Morphogramme lexical : indique la famille du mot (le t de « enfant », enfanter)"
         ],
-        "tip": "Son ou information ?"
+        "tip": "Son ou information ? Et si information : grammaticale ou de famille ?"
       }
     ]
   },
@@ -2386,8 +2388,8 @@ const PHRASES_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 4",
-        "title": "Les logogrammes",
-        "body": "• LOGOGRAMME : graphème qui permet de distinguer graphiquement les homophones, des mots qui se prononcent pareil.\n• GRAMMATICAL : il différencie les séries homonymiques grammaticales (son / sont, se / ce, s’est / c’est).\n• LEXICAL : il différencie les homophones du lexique (bon / bond, lait / laid, chant / champ).\n• Les trois systèmes de Nina Catach : PHONOGRAMMIQUE (l’écrit note l’oral), MORPHOGRAMMIQUE (informations grammaticales et lexicales), LOGOGRAMMIQUE (différencier les homophones).\n• Un graphème peut cumuler les rôles : le s de « cours » est morphogramme lexical (la course) et logogramme (court, cour).",
+        "title": "Les logogrammes : distinguer les homophones",
+        "body": "L’essentiel : les homophones se prononcent pareil ; le logogramme les distingue à l’écrit.\n\n• LOGOGRAMME : graphème qui permet de distinguer graphiquement les homophones.\n• GRAMMATICAL : il différencie les séries homonymiques grammaticales.\n→ Exemples : son / sont, se / ce, s’est / c’est.\n• LEXICAL : il différencie les homophones du lexique.\n→ Exemples : bon / bond, lait / laid, chant / champ.\n• Les trois systèmes de Nina Catach :\n→ PHONOGRAMMIQUE : l’écrit note l’oral.\n→ MORPHOGRAMMIQUE : informations grammaticales et lexicales.\n→ LOGOGRAMMIQUE : différencier les homophones.\n• Un graphème peut cumuler les rôles : le s de « cours » est morphogramme lexical (la course) et logogramme (court, cour).\n\nÀ retenir : même son, écriture différente = logogramme, grammatical ou lexical.",
         "tip": "Homophones distingués à l’écrit = logogrammes."
       },
       {
@@ -2472,12 +2474,12 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "logogramme",
         "title": "Exercice sur ardoise — Logogrammes",
-        "prompt": "Écris de mémoire : la définition du logogramme, un exemple grammatical, un exemple lexical, et les trois systèmes de Catach.",
+        "prompt": "Écris de mémoire, en 4 points : 1) la définition du logogramme ; 2) un exemple de logogramme grammatical ; 3) un exemple de logogramme lexical ; 4) les trois systèmes de Catach, avec le rôle de chacun en quelques mots.",
         "checklist": [
           "Logogramme : distingue graphiquement les homophones",
           "Grammatical : son / sont",
-          "Lexical : bon / bond, lait / laid",
-          "Systèmes : phonogrammique, morphogrammique, logogrammique"
+          "Lexical : bon / bond (ou lait / laid)",
+          "Systèmes : phonogrammique (note l’oral), morphogrammique (informations), logogrammique (distingue les homophones)"
         ],
         "tip": "Même son, écriture différente."
       }
@@ -2492,7 +2494,7 @@ const PHRASES_STEPS_DATA = [
         "type": "memo",
         "tag": "Mémo — Étape 5",
         "title": "Quatre valeurs des graphèmes",
-        "body": "Selon leur position dans le mot, les graphèmes ont des valeurs différentes.\n• VALEUR DE BASE : manière la plus fréquente de lire la lettre. Dans « promenade », tous les graphèmes ont des valeurs de base.\n• VALEUR DE POSITION : la position modifie la prononciation. S se prononce [z] dans « rose », car placé entre deux voyelles.\n• VALEUR AUXILIAIRE : le graphème n’est pas prononcé mais modifie la prononciation d’un autre. Dans « guider », u ne se prononce pas mais modifie le g.\n• VALEUR ZÉRO : le graphème n’est pas prononcé et n’influence aucun autre. Dans « bois », s ne se prononce pas et ne change rien.",
+        "body": "L’essentiel : selon sa position et son rôle dans le mot, un graphème ne se lit pas toujours de la même façon.\n\n• VALEUR DE BASE : la manière la plus fréquente de lire la lettre.\n→ Dans « promenade », tous les graphèmes ont des valeurs de base.\n• VALEUR DE POSITION : la position modifie la prononciation.\n→ Le s de « rose » se prononce comme un z, car il est placé entre deux voyelles.\n• VALEUR AUXILIAIRE : le graphème n’est pas prononcé, mais il modifie la prononciation d’un autre.\n→ Dans « guider », le u ne se prononce pas, mais il modifie le g.\n• VALEUR ZÉRO : le graphème n’est pas prononcé et n’influence aucun autre.\n→ Dans « bois », le s ne se prononce pas et ne change rien.\n\nÀ retenir : base = lecture habituelle ; position = modifiée par la place ; auxiliaire = aide une autre lettre ; zéro = sans effet.",
         "tip": "Base, position, auxiliaire, zéro."
       },
       {
@@ -2613,12 +2615,12 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "valeurs_lettres",
         "title": "Exercice sur ardoise — Valeurs",
-        "prompt": "Écris de mémoire les quatre valeurs des lettres avec l’exemple de chacune.",
+        "prompt": "Écris de mémoire, en 4 points, les quatre valeurs des graphèmes : 1) valeur de base ; 2) valeur de position ; 3) valeur auxiliaire ; 4) valeur zéro. Pour chacune, la définition courte et l’exemple du mémo.",
         "checklist": [
-          "Base : promenade",
-          "Position : s = [z] dans rose",
-          "Auxiliaire : u de guider modifie le g",
-          "Zéro : s de bois, muet sans influence"
+          "Base : lecture la plus fréquente (« promenade »)",
+          "Position : la place modifie la prononciation (s de « rose », entre deux voyelles)",
+          "Auxiliaire : non prononcé, mais modifie une autre lettre (u de « guider »)",
+          "Zéro : non prononcé et sans influence (s de « bois »)"
         ],
         "tip": "Base, position, auxiliaire, zéro."
       }
@@ -2632,8 +2634,8 @@ const PHRASES_STEPS_DATA = [
       {
         "type": "memo",
         "tag": "Mémo — Étape 6",
-        "title": "Classer les erreurs d’orthographe",
-        "body": "• EXTRAGRAPHIQUE : écrit erroné parce que l’oral est erroné. Confusion de consonnes ou de voyelles, omission de phonème : « suchoter » pour chuchoter, « moner » pour mener.\n• PHONOGRAMMIQUE : oral juste, écrit erroné, mauvaise transcription des phonèmes : « briler » pour briller, « merite » pour mérite, « ridaus » pour rideaux.\n• MORPHOGRAMMIQUE : accords et marques grammaticales ou lexicales : « les rue » pour les rues, « chevaus » pour chevaux, « je dit » pour je dis.\n• LOGOGRAMMIQUE : confusion d’homophones : « du vain » pour du vin, « ils ce sont dit » pour se.\n• IDÉOGRAMMIQUE : majuscules et ponctuation. NON FONCTIONNELLE : lettres injustifiables, anomalies : « sculteur » pour sculpteur.",
+        "title": "Classer les erreurs : les quatre catégories à connaître",
+        "body": "L’essentiel : pour classer une erreur, demande-toi ce qui est raté — la transcription du son, l’accord ou la famille, l’homophone, ou une lettre injustifiable.\n\n• PHONOGRAMMIQUE : l’oral est juste, l’écrit est erroné ; mauvaise transcription des phonèmes.\n→ « briler » pour briller, « merite » pour mérite, « ridaus » pour rideaux.\n• MORPHOGRAMMIQUE : accords et marques grammaticales ou lexicales.\n→ « les rue » pour les rues, « chevaus » pour chevaux, « je dit » pour je dis.\n• LOGOGRAMMIQUE : confusion d’homophones.\n→ « du vain » pour du vin, « ils ce sont dit » pour se.\n• NON FONCTIONNELLE : lettres injustifiables, anomalies.\n→ « sculteur » pour sculpteur.\n• Pour info seulement, pas à apprendre : extragraphique (oral erroné : « suchoter » pour chuchoter, « moner » pour mener) et idéogrammique (majuscules et ponctuation).\n\nÀ retenir : phonogrammique, morphogrammique, logogrammique, non fonctionnelle.",
         "tip": "Oral erroné ou écrit erroné ? C’est la première question."
       },
       {
@@ -2754,15 +2756,14 @@ const PHRASES_STEPS_DATA = [
         "type": "ardoise",
         "natureId": "erreurs_catach",
         "title": "Exercice sur ardoise — Typologie des erreurs",
-        "prompt": "Écris de mémoire les catégories d’erreurs de Catach avec un exemple de chacune.",
+        "prompt": "Écris de mémoire, en 4 points, les quatre catégories d’erreurs à connaître, avec un exemple d’erreur et sa correction pour chacune : 1) phonogrammique ; 2) morphogrammique ; 3) logogrammique ; 4) non fonctionnelle. Ne t’occupe pas des catégories « pour approfondir ».",
         "checklist": [
-          "Extragraphique : suchoter (oral erroné)",
-          "Phonogrammique : briler (transcription)",
-          "Morphogrammique : les rue (accord)",
-          "Logogrammique : du vain (homophone)",
-          "Idéogrammique : majuscules, ponctuation ; non fonctionnelle : sculteur"
+          "Phonogrammique : mauvaise transcription (« briler » pour briller)",
+          "Morphogrammique : accord ou marque (« les rue » pour les rues)",
+          "Logogrammique : confusion d’homophones (« du vain » pour du vin)",
+          "Non fonctionnelle : lettre injustifiable (« sculteur » pour sculpteur)"
         ],
-        "tip": "Oral erroné ou écrit erroné ?"
+        "tip": "Qu’est-ce qui est raté : le son transcrit, l’accord / la famille, l’homophone, ou une lettre injustifiable ?"
       }
     ]
   }
@@ -5409,7 +5410,7 @@ function StepPlayer({ step, totalSteps, allSteps, onClose, onComplete, onRecordR
                   )}
                 </div>
 
-                <p className="text-base sm:text-lg font-medium text-[#1C1917] leading-relaxed">{card.prompt}</p>
+                <p className="text-base sm:text-lg font-medium text-[#1C1917] leading-relaxed whitespace-pre-line">{card.prompt}</p>
 
                 {!ardoiseRevealed ? (
                   <button
