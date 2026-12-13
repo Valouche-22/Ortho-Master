@@ -56,6 +56,8 @@ import {
 // ============================================================================
 // OrthoMaître — données : phonèmes et phonologie / système orthographique
 // ============================================================================
+// OrthoMaître — données : phonèmes et phonologie / système orthographique
+// ============================================================================
 
 const NATURES_SHEETS = [
   {
@@ -1108,27 +1110,27 @@ const STEPS_DATA = [
       {
         "type": "qcm",
         "natureId": "e_caduc",
-        "prompt": "« Femme » se transcrit...",
+        "prompt": "Dans « femme », le e se prononce comme...",
         "options": [
-          "[fɛm]",
-          "[fam]",
-          "[fəm]"
+          "Le e de « père »",
+          "Le a de « patte »",
+          "Le e muet de « robe »"
         ],
         "answer": 1,
-        "hint": "Le e de femme vaut [a].",
-        "explanationRight": "Exact ! Femme [fam] : le e s’y prononce [a].",
-        "explanationWrong": "Piège classique : « femme » se prononce [fam].",
-        "testTip": "Femme = [fam]."
+        "hint": "Piège classique du e caduc.",
+        "explanationRight": "Exact ! Dans femme, le e se prononce comme un a.",
+        "explanationWrong": "Piège classique : femme se prononce comme « fame ».",
+        "testTip": "Femme se prononce comme fame."
       },
       {
         "type": "ardoise",
         "natureId": "e_caduc",
         "title": "Exercice sur ardoise — Bilan phonologie",
-        "prompt": "Écris de mémoire : la règle du e caduc en finale, cinq graphies de [k] avec un exemple, et la transcription de « femme ».",
+        "prompt": "Écris de mémoire : la règle du e caduc en finale, cinq graphies du son « k » avec un exemple, et la prononciation particulière de « femme ».",
         "checklist": [
-          "E caduc final : chute (robe [ʁɔb]), sauf le et ce",
-          "[k] : qu (qui), c (cacher), k (koala), ch (chorale), q (cinq)",
-          "Femme = [fam]"
+          "E caduc final : chute (robe), sauf le et ce",
+          "Son « k » : qu (qui), c (cacher), k (koala), ch (chorale), q (cinq)",
+          "Femme se prononce comme fame"
         ],
         "tip": "Un phonème, plusieurs graphies."
       }
@@ -1430,18 +1432,18 @@ const EXAM_BANK_L2 = [
     "natureId": "e_caduc",
     "sentence": "Une femme arrive.",
     "target": "femme",
-    "prompt": "« Femme » se transcrit...",
+    "prompt": "Dans « femme », le e se prononce comme...",
     "options": [
-      "[fɛm]",
-      "[fam]",
-      "[fəm]",
-      "[fɛmə]"
+      "Le e de « père »",
+      "Le a de « patte »",
+      "Le e muet de « robe »",
+      "Le eu de « jeune »"
     ],
     "answer": 1,
     "hint": "Piège classique.",
-    "expRight": "[fam] : le e vaut [a].",
-    "expWrong": "Femme se prononce [fam].",
-    "testTip": "Femme = [fam]."
+    "expRight": "Dans femme, le e se prononce comme un a.",
+    "expWrong": "Femme se prononce comme fame.",
+    "testTip": "Femme comme fame."
   },
   {
     "natureId": "phoneme",
@@ -1518,17 +1520,17 @@ const EXAM_BANK_L2_S2 = [
     "natureId": "consonnes",
     "sentence": "Un fusil ancien.",
     "target": "fusil",
-    "prompt": "« Fusil » se transcrit...",
+    "prompt": "Dans « fusil », quelles lettres sont muettes ou trompeuses ?",
     "options": [
-      "[fyzil]",
-      "[fyzi]",
-      "[fuzi]",
-      "[fyziʎ]"
+      "Le s se prononce z et le l final est muet",
+      "Le u se prononce ou",
+      "Le f est muet",
+      "Toutes les lettres se prononcent"
     ],
-    "answer": 1,
+    "answer": 0,
     "hint": "Le l final est muet.",
-    "expRight": "[fyzi] : s vaut [z], l final muet.",
-    "expWrong": "Fusil = [fyzi].",
+    "expRight": "Fusil : s vaut z, l final muet.",
+    "expWrong": "Fusil se prononce « fuzi ».",
     "testTip": "L final muet."
   },
   {
@@ -1722,35 +1724,35 @@ const EXAM_BANK_L2_S2 = [
     "natureId": "e_caduc",
     "sentence": "Un agneau blanc.",
     "target": "agneau",
-    "prompt": "« Agneau » se transcrit...",
+    "prompt": "Dans « agneau », combien de phonèmes entend-on ?",
     "options": [
-      "[aɲo]",
-      "[agno]",
-      "[aɲeau]",
-      "Des morphogrammes grammaticaux"
+      "3",
+      "6",
+      "4",
+      "5"
     ],
     "answer": 0,
-    "hint": "Gn vaut [ɲ], eau vaut [o].",
-    "expRight": "[aɲo].",
-    "expWrong": "Agneau = [aɲo].",
-    "testTip": "Gn = [ɲ]."
+    "hint": "Gn vaut un seul son, eau vaut o.",
+    "expRight": "Agneau : 3 phonèmes, a, gn, o.",
+    "expWrong": "6 lettres, mais 3 phonèmes.",
+    "testTip": "Gn et eau valent chacun un son."
   },
   {
     "natureId": "phoneme",
     "sentence": "Jeune et sage.",
     "target": "Jeune",
-    "prompt": "« Jeune » se transcrit...",
+    "prompt": "Dans « jeune », le groupe eu se prononce comme...",
     "options": [
-      "[ʒœn]",
-      "[ʒon]",
-      "[ʒun]",
-      "[ʒyn]"
+      "Le eu de « peur »",
+      "Le ou de « jour »",
+      "Le u de « rue »",
+      "Le o de « rose »"
     ],
     "answer": 0,
-    "hint": "Eu vaut [œ].",
-    "expRight": "[ʒœn].",
-    "expWrong": "Jeune = [ʒœn].",
-    "testTip": "Eu = [œ] ici."
+    "hint": "Eu ouvert, comme dans peur.",
+    "expRight": "Jeune : eu ouvert, comme dans peur.",
+    "expWrong": "Jeune se prononce avec le eu de peur.",
+    "testTip": "Eu ouvert dans jeune."
   }
 ];
 
